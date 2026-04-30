@@ -1,0 +1,6 @@
+theme: jekyll-theme-cayman
+name: JManc
+markdown: kramdown
+title: JManc Unconference 2018
+baseurl: /
+google_analytics: UA-116314007-1
